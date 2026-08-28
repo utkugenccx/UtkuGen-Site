@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Ece Yılmaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <a href="index.html" class="id"><span class="dot"></span>ECE YILMAZ</a>
+  <nav>
+    <div class="nav-links">
+      <a href="index.html">Anasayfa</a>
+      <a href="work.html">Çalışmalar</a>
+      <a href="blog.html" class="current">Blog</a>
+      <a href="contact.html">İletişim</a>
+    </div>
+    <a href="contact.html" class="rfp">Başlayalım</a>
+    <button class="nav-toggle mono">Menü</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow"><span class="rule"></span>Yazılar</div>
+      <h1 class="display">Süreç notları<br>ve <em>ara</em> düşünceler.</h1>
+      <p class="lede">Vaka çalışmalarına sığmayan detaylar, okuduğum şeyler ve tasarım pratiği üzerine notlar burada.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+
+      <a href="blog-post.html" class="featured-post reveal" style="display:grid; text-decoration:none;">
+        <div class="thumb art-d"></div>
+        <div>
+          <div class="meta mono">Öne çıkan · Süreç · 8 dk okuma</div>
+          <h3>Sessiz doğrulama: kullanıcıyı hiç durdurmadan kimlik kontrolü yapmak</h3>
+          <p>Fernbank'ta doğrulama adımını akışın dışına çıkarıp arka planda çalıştırdığımızda ne öğrendik — ve bunun her ürüne uygun olmadığı yerler.</p>
+          <span class="btn ghost">Yazıyı oku</span>
+        </div>
+      </a>
+
+      <div class="filter-row reveal">
+        <button class="active" data-cat="all">Tümü</button>
+        <button data-cat="surec">Süreç</button>
+        <button data-cat="sistem">Tasarım sistemleri</button>
+        <button data-cat="kisisel">Kişisel</button>
+      </div>
+
+      <div class="post-grid">
+        <a href="blog-post.html" class="post-card reveal" data-cat="surec" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-a"></div>
+          <div class="meta mono">Süreç · 6 dk</div>
+          <h4>Terk oranını düşürmeden önce anlamamız gereken şey</h4>
+          <p>Bir akışı iyileştirmeden önce sorduğumuz beş soru, ve genelde atladığımız bir tanesi.</p>
+        </a>
+        <a href="blog-post.html" class="post-card reveal" data-cat="sistem" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-b"></div>
+          <div class="meta mono">Tasarım sistemleri · 9 dk</div>
+          <h4>Bir bileşen kütüphanesi ne zaman "bitmiş" sayılır?</h4>
+          <p>Asla bitmiyor — ama "yeterince kararlı" ile "hâlâ deneysel" arasındaki çizgiyi nasıl çiziyoruz.</p>
+        </a>
+        <a href="blog-post.html" class="post-card reveal" data-cat="kisisel" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-c"></div>
+          <div class="meta mono">Kişisel · 4 dk</div>
+          <h4>Yedi yılda öğrendiğim, kimsenin söylemediği şeyler</h4>
+          <p>Portfolyoya girmeyen dersler: müşteriyle sınır koymak, "hayır" demeyi öğrenmek, tükenmişlikle baş etmek.</p>
+        </a>
+        <a href="blog-post.html" class="post-card reveal" data-cat="surec" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-d"></div>
+          <div class="meta mono">Süreç · 7 dk</div>
+          <h4>Araştırma bulgularını mühendislere nasıl anlatıyorum</h4>
+          <p>Bir insight'ın "ilginç" olmaktan çıkıp "uygulanabilir" hale gelmesi için gereken çeviri adımı.</p>
+        </a>
+        <a href="blog-post.html" class="post-card reveal" data-cat="sistem" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-a"></div>
+          <div class="meta mono">Tasarım sistemleri · 5 dk</div>
+          <h4>Token isimlendirmede yaptığımız üç hata</h4>
+          <p>İyi niyetli ama kafa karıştırıcı bir isimlendirme sisteminin altı ay sonra bize maliyeti.</p>
+        </a>
+        <a href="blog-post.html" class="post-card reveal" data-cat="kisisel" style="text-decoration:none; color:inherit;">
+          <div class="thumb art-b"></div>
+          <div class="meta mono">Kişisel · 6 dk</div>
+          <h4>Freelance'e geçerken kimseye sormadığım sorular</h4>
+          <p>Sözleşmeli çalışmaya geçmeden önce keşke bildiğim şeyler.</p>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section tight reveal">
+    <div class="wrap">
+      <div class="newsletter">
+        <div>
+          <h3>Yeni yazılardan haberdar ol</h3>
+          <p>Ayda bir, süreç notları ve vaka çalışması detayları. Spam yok.</p>
+        </div>
+        <div>
+          <form class="nl-form" id="nl-form">
+            <input type="email" required placeholder="e-posta adresin" aria-label="E-posta adresin">
+            <button class="btn primary" type="submit">Kayıt ol</button>
+          </form>
+          <div class="form-note" id="nl-note"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="num mono">02 / İLETİŞİM</div>
+    <br>
+    <a class="big-link" href="contact.html">Birlikte çalışalım<span class="u"></span></a>
+    <div class="foot-row">
+      <div class="socials">
+        <a href="contact.html">LinkedIn</a>
+        <a href="work.html">Çalışmalar</a>
+        <a href="work.html#cv">Özgeçmiş (PDF)</a>
+      </div>
+      <div class="copy">© 2026 ECE YILMAZ — TASARLADI &amp; KODLADI</div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

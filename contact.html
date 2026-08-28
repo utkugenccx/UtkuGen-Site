@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İletişim — Ece Yılmaz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site">
+  <a href="index.html" class="id"><span class="dot"></span>ECE YILMAZ</a>
+  <nav>
+    <div class="nav-links">
+      <a href="index.html">Anasayfa</a>
+      <a href="work.html">Çalışmalar</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html" class="current">İletişim</a>
+    </div>
+    <a href="contact.html" class="rfp">Başlayalım</a>
+    <button class="nav-toggle mono">Menü</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow"><span class="rule"></span>İletişim</div>
+      <h1 class="display">Bir proje mi var,<br>yoksa sadece <em>merhaba</em> mı?</h1>
+      <p class="lede">Formu doldur ya da doğrudan e-posta at — genelde bir iş günü içinde dönüş yapıyorum.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="reveal">
+          <form id="contact-form">
+            <div class="field">
+              <label for="name">İsim</label>
+              <input type="text" id="name" required placeholder="Adın Soyadın">
+            </div>
+            <div class="field">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" required placeholder="sen@sirket.com">
+            </div>
+            <div class="field">
+              <label for="budget">Bütçe aralığı (opsiyonel)</label>
+              <input type="text" id="budget" placeholder="ör. 50.000–100.000₺">
+            </div>
+            <div class="field">
+              <label for="message">Proje hakkında birkaç cümle</label>
+              <textarea id="message" required placeholder="Ne üzerinde çalışıyorsun, zaman çizelgen nedir?"></textarea>
+            </div>
+            <button type="submit" class="btn primary">Mesajı gönder</button>
+            <div class="form-note" id="cf-note"></div>
+          </form>
+        </div>
+
+        <div class="reveal">
+          <div class="toolset">
+            <div class="row"><span class="k">E-posta</span><span class="v"><a href="mailto:merhaba@eceyilmaz.design">merhaba@eceyilmaz.design</a></span></div>
+            <div class="row"><span class="k">LinkedIn</span><span class="v"><a href="#">/in/eceyilmaz</a></span></div>
+            <div class="row"><span class="k">Instagram</span><span class="v"><a href="#">@eceyilmaz.design</a></span></div>
+            <div class="row"><span class="k">Konum</span><span class="v">İstanbul, TR (uzaktan çalışıyorum)</span></div>
+            <div class="row"><span class="k">Yanıt süresi</span><span class="v">~1 iş günü</span></div>
+            <div class="row"><span class="k">Müsaitlik</span><span class="v">Q4 2026 için 1 yer kaldı</span></div>
+          </div>
+          <p style="margin-top:28px; font-size:14px; color:var(--ink-soft); max-width:44ch;">Not: Bu form şu an bir demo — gerçek gönderim için Formspree, Netlify Forms gibi bir servise bağlamak gerekiyor. İstersen bunu senin için kurabilirim.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-row" style="margin-top:0;">
+      <div class="socials">
+        <a href="index.html">Anasayfa</a>
+        <a href="work.html">Çalışmalar</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="copy">© 2026 ECE YILMAZ — TASARLADI &amp; KODLADI</div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
